@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device=width, initial-scale=1.0">
+    <title>Go Itu Web</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+</head>
+<body>
+  
+  <!-- Navbar -->
+    <header class="topo">
+   <div class="menu-esquerda">
+    <span class="material-icons icone">menu</span>
+    <span class="material-icons icone">favorite_border</span>
+  </div>
+
+  <div class="meu-texto">
+    <h1>TURISMO</h1>
+  </div>
+
+  <div class="logo">
+      <span><img src="img/logo go itu sem fundo.png" alt=""></span>
+    </div>
+  </header>
+
+  <!-- Ícone do menu no topo -->
+<span class="material-icons menu-icone" onclick="abrirMenu()">menu</span>
+
+<!-- NAV BAR lateral oculta -->
+<nav id="menuLateral" class="navbar-lateral">
+  <span class="material-icons fechar" onclick="fecharMenu()">close</span>
+  <ul>
+    <li><a href="index.html">INÍCIO</a></li>
+    <li><a href="historia.html">HISTÓRIA</a></li>
+    <li><a href="galeria.html">GALERIA</a></li>
+    <li><a href="turismo.html">TURISMO</a></li>
+    <li><a href="cultura.html">CULTURA</a></li>
+    <li><a href="projeto.html">PROJETO</a></li>
+    <li><a href="integrantes.html">INTEGRANTES</a></li>
+  </ul>
+</nav>
+
+<script>
+  function abrirMenu() {
+    document.getElementById("menuLateral").classList.add("ativo");
+  }
+
+  function fecharMenu() {
+    document.getElementById("menuLateral").classList.remove("ativo");
+  }
+</script>
+</body>
+
+
+
+   <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade de Imagens com Texto</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="grid-container">
+        <div class="grid-item">
+            <div class="image-overlay-container">
+                <img src="img/imagem hotel qualquer.jpeg" alt="Descrição da Imagem 1">
+                <div class="overlay-text">Texto sobre Imagem 1</div>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <div class="image-overlay-container">
+                <img src="imagem2.jpg" alt="Descrição da Imagem 2">
+                <div class="overlay-text">Texto sobre Imagem 2</div>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <div class="image-overlay-container">
+                <img src="imagem3.jpg" alt="Descrição da Imagem 3">
+                <div class="overlay-text">Texto sobre Imagem 3</div>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <div class="image-overlay-container">
+                <img src="imagem4.jpg" alt="Descrição da Imagem 4">
+                <div class="overlay-text">Texto sobre Imagem 4</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
+</body>
+</html>
+</html>
